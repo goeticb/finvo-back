@@ -5,7 +5,8 @@ export const INVOICE_STATUS_VALUES = [
   "accepted",
   "disputed",
   "canceled",
-  "paid"
+  "paid",
+  "sold to Finvo"
 ] as const;
 export type InvoiceStatus = (typeof INVOICE_STATUS_VALUES)[number];
 
